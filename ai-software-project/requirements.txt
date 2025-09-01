@@ -1,0 +1,7 @@
+Flask==2.0.1
+tensorflow==2.6.0
+numpy==1.21.0
+Pillow==8.4.0
+scikit-learn==0.24.2
+opencv-python==4.5.3.20210927
+requests==2.26.0
